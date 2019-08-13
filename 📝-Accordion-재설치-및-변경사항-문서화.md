@@ -8,6 +8,8 @@
 
 3. 암호는 슬랙에 올렸습니다.
 
+![image-20190813234259171](http://ww3.sinaimg.cn/large/006tNc79gy1g5yflh4qtnj30dc033wes.jpg)
+
 ## 포트
 Node Port가 30000~ 이후 부터 지원을 해서 부득이 하게 변경을 했습니다. ( DB 및 flask)
 
@@ -34,3 +36,5 @@ Node Port가 30000~ 이후 부터 지원을 해서 부득이 하게 변경을 �
 ## 템플릿 
 ![image](https://user-images.githubusercontent.com/12870549/62960567-de156900-be35-11e9-9643-32fae9f6cb9b.png)
 
+## (선택) tensor-serving health check
+![image-20190813234533823](http://ww2.sinaimg.cn/large/006tNc79gy1g5yfo2ntzkj30vq0bwq3r.jpg)
