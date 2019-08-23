@@ -1,3 +1,5 @@
+## 서버 폴더 구조
+
 ```
 📦server
  ┣ 📂controller # API 라우터
@@ -60,6 +62,8 @@
  ┣ 📜run_crawler.sh
  ┣ 📜thread_job.py
 ```
+
+## 클라이언트 폴더 구조
 
 ```
 📦client
