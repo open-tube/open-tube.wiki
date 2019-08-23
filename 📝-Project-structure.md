@@ -39,18 +39,6 @@
  ┃ ┣ 📜reply_gif.py
  ┃ ┣ 📜thumbnail.py
  ┃ ┗ 📜utils.py
- ┣ 📂tensorflow  # 감성분석 코드
- ┃ ┣ 📂model
- ┃ ┃ ┗ 📂word2vec
- ┃ ┃ ┃ ┣ 📜word2vec.model
- ┃ ┃ ┃ ┣ 📜word2vec.model.trainables.syn1neg.npy
- ┃ ┃ ┃ ┗ 📜word2vec.model.wv.vectors.npy
- ┃ ┗ 📂src
- ┃ ┃ ┣ 📜SentimentAnalysisEN.py
- ┃ ┃ ┣ 📜SentimentAnalysisKR.py
- ┃ ┃ ┣ 📜glove.ipynb
- ┃ ┃ ┣ 📜test_EN.ipynb
- ┃ ┃ ┗ 📜test_KR.ipynb
  ┣ 📜README.md
  ┣ 📜__init__.py
  ┣ 📜app.py
