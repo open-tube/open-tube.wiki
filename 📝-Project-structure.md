@@ -136,3 +136,39 @@
  ┣ 📜wct.conf.json
  ┗ 📜webpack.config.js
 ```
+
+## 테스트하기
+
+- 개발과정 테스트
+
+```bash
+# client 폴더로 이동
+cd client
+
+# webpack-dev-server 실행
+npm run dev
+
+# UI 테스트
+npm run storybook
+```
+
+- 배포 전 테스트
+
+```bash
+# Travis CI 자동 Build 검사
+# 단위 테스트
+npm test
+```
+
+## 배포하기
+
+```bash
+# Develop 버전 배포
+npm run bundle
+
+# Production 버전 배포
+npm run production
+
+## main-bundle.js 생성 후, server에서 구동
+## (이후, 파이어베이스에서 사용할 예정)
+```
