@@ -176,3 +176,5 @@ npm run production
 ## main-bundle.js 생성 후, server에서 구동
 ## (이후, 파이어베이스에서 사용할 예정)
 ```
+
+[Accordion](http://101.101.167.71:30000) 에서 관리 가능
